@@ -1,0 +1,6 @@
+#VIRTUAL ENVIRONMENT
+venv
+
+#CACHES
+__pycache__
+.pytest-caches

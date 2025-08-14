@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CubeIt</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 50px;
+      text-align: center;
+    }
+    input[type="number"] {
+      padding: 8px;
+      width: 200px;
+      font-size: 16px;
+    }
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CubeIt</h1>
+  <input type="number" id="numberInput" placeholder="Enter a number">
+  <button onclick="cubeNumber()">Cube</button>
+
+  <div id="result"></div>
+
+  <script>
+    function cubeNumber() {
+      const input = document.getElementById("numberInput").value;
+      const resultDiv = document.getElementById("result");
+
+      if (input === "") {
+        resultDiv.textContent = "Please enter a number!";
+      } else {
+        const num = Number(input);
+        const cube = Math.pow(num, 3);
+        resultDiv.textContent = `Cube: ${cube}`;
+      }
+    }
+  </script>
+
+</body>
+</html>
